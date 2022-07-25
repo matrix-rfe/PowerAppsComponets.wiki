@@ -1,3 +1,3 @@
-# ## ### ## # # Welcome to the PowerAppsComponets wiki by Daniel1313!
+#  Welcome to the PowerAppsComponets wiki by Daniel1313!
 
 
